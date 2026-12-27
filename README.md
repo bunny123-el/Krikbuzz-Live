@@ -137,11 +137,13 @@ The WebSocket load and reconnect commands require the backend to be running. Liv
 
 ## Deployment
 
-- Frontend: Vercel from `client/`
-- Backend: Render/Railway/Fly.io with a persistent process and WebSocket support
-- Database: MongoDB Atlas
-- Optional Redis: set `REDIS_URL`; implement pub/sub for additional instances
-- Use HTTPS/WSS and real environment secrets, including `CRICKET_API_KEY`, on the backend only
+1. Deploy the backend on Render using the repository's `render.yaml` Blueprint. It uses the free web-service plan and an automatically generated `JWT_SECRET`.
+2. Deploy the frontend on Vercel with the project root set to `client`.
+3. In Vercel, set `VITE_API_URL` to the Render service's HTTPS URL and `VITE_WS_URL` to the same host using `wss://`.
+4. In Render, set `CORS_ORIGIN` to the Vercel deployment origin.
+5. To enable real provider matches, add `CRICKET_API_KEY` in Render's environment settings only. Never set it in Vercel.
+
+The free Render service may sleep after inactivity, so its first request can take about a minute. Without `MONGODB_URI`, the app uses in-memory data that resets when the service restarts; configure MongoDB Atlas for persistent user and match data. Optional Gemini, Redis, and push features require their respective backend environment variables.
 
 Never commit `.env` or credentials.
 
