@@ -1,0 +1,103 @@
+# Project Progress
+
+## Completed
+- [x] Monorepo project structure
+- [x] React/Vite frontend pages and responsive sports UI
+- [x] Express server and centralized error handling
+- [x] Helmet and CORS configuration
+- [x] Mongoose schemas
+- [x] In-memory local fallback
+- [x] JWT signup/login and bcrypt
+- [x] Public fan signup and admin role middleware
+- [x] Cricket scoring engine
+- [x] Automatic two-second demo simulator
+- [x] Required match REST endpoints
+- [x] Native WebSocket rooms and replay high-water marking
+- [x] 50-client load script
+- [x] Prediction API and settlement logic
+- [x] Leaderboard API
+- [x] Fan chat API and local moderation/rate limiting
+- [x] Grounded Match AI API
+- [x] Gemini service with fallback commentary/moderation
+- [x] PWA manifest and service worker shell
+- [x] Vitest engine/API tests
+- [x] README and interview notes
+- [x] Frontend production build executed successfully
+- [x] Phase 3 Gemini service integration with bounded commentary queue
+- [x] Grounded Ask the Match intent and factual validation
+- [x] AI commentary persistence hooks
+- [x] Safe fail-open local moderation and fail-closed provider failures
+- [x] Home live snapshot data replaces hardcoded statistics
+- [x] Live commentary, loading, error and animated UI states
+- [x] 20 Phase 3 automated tests executed successfully
+- [x] Frontend and backend live smoke checks passed
+- [x] Phase 4 bonus integrations: voice AI, PWA shell, IndexedDB, push routes, Redis bridge and innings summaries
+- [x] Final 20-test suite passed
+- [x] 50-client live performance test passed at 46 ms for first-ball fan visibility
+- [x] Live reconnection replay script executed
+- [x] Frontend production build passed
+- [x] Deployment configuration and evaluation scorecard completed
+- [x] CORS corrected for localhost and 127.0.0.1 browser testing
+- [x] Playwright Chromium installed
+- [x] 4 responsive browser checks passed at 360, 390, 768 and desktop widths
+- [x] Live ball payload includes score, wickets, overs, batters, bowler, partnership and target
+- [x] React scoreboard applies each WebSocket delivery instantly
+- [x] Required run rate and runs-needed target display implemented for the chase
+- [x] 21 backend tests passed
+- [x] 5 Playwright browser tests passed, including real live-score mutation
+- [x] Premium live scoreboard enriched with projection, remaining balls, batter/bowler figures and boundary colors
+- [x] Detailed scorecard enriched with innings switching, extras, wickets, partnerships and actual-data charts
+- [x] Prediction countdown, live history polling, accuracy and correct/incorrect states
+- [x] Leaderboard podium and live current-user highlighting
+- [x] Fan chat emoji shortcuts and live connected-fan count
+- [x] Dark/light theme toggle and mobile sticky scoreboard
+- [x] 22 backend tests passed
+- [x] Live delivery interval changed to 2 seconds
+- [x] Six-ball over-by-over delivery display added
+- [x] Next delivery countdown added
+- [x] Target-reaching celebration and confetti overlay added
+- [x] 50-client WebSocket latency test passed with 12 ms maximum observed local broadcast latency
+- [x] 5 Playwright browser tests passed
+- [x] 50-client live delivery test passed at 54 ms
+- [x] 10 Vitest tests executed successfully
+- [x] 50-client WebSocket load test executed successfully
+- [x] Backend live smoke test executed successfully
+- [x] Phase 2 ordered WebSocket replay hardening
+- [x] Phase 2 live chat WebSocket updates
+- [x] Phase 2 live leaderboard refresh support
+- [x] Prediction lock for started and completed overs
+- [x] Concurrent duplicate prediction test
+- [x] Chat abusive-content test
+- [x] Chat rolling 5-message/10-second test
+- [x] 50-client ordered replay and live delivery test
+- [x] 16 Vitest tests executed successfully
+- [x] 50-client live load test delivered to every client in 182 ms
+- [x] Frontend production build executed successfully
+- [x] Added server-only Cricket Data/CricAPI proxy with HTTPS enforcement, response sanitization, timeout and shared cache
+- [x] Added provider-backed current match list, scorecard and ball-by-ball views without changing demo API contracts
+- [x] Added server-reported prediction lock/countdown status
+- [x] Corrected innings-specific analytics, legal-ball run-rate trend and wicket markers
+- [x] Added async three-highlight innings summaries with verified-fact validation and deterministic fallback
+- [x] Added an installable PWA icon and cached same-origin app assets for offline shell use
+- [x] Strengthened 50-client WebSocket latency and reconnect replay checks
+- [x] Fixed chat and leaderboard avatar casing errors
+- [x] Added byes and leg-byes to scoring, extras breakdown and ball-by-ball display
+- [x] Kept dot-ball analytics scoped to legal, scoreless deliveries in the selected innings
+- [x] Fixed provider team and scorecard response normalization
+
+## Latest local verification
+- [x] 31 backend Vitest tests passed
+- [x] Client production build passed (Vite reports a 792 kB bundle-size warning)
+- [x] 5 Playwright tests passed at 360, 390, 768 and desktop sizes
+- [x] 50-client delivery load test passed at 11 ms in the local run
+- [x] WebSocket missed-delivery replay passed with unique, ordered sequences
+
+## Pending / requires credentials or external infrastructure
+- [ ] Live MongoDB Atlas connection
+- [ ] Live Gemini provider verification
+- [ ] Redis multi-instance deployment verification
+- [ ] Web Push VAPID infrastructure
+- [x] Full current Playwright browser suite (5 tests)
+- [ ] Production deployment verification
+- [ ] Live Cricket Data/CricAPI calls (requires a valid server-side `CRICKET_API_KEY` and plan coverage)
+- [ ] Provider refresh rate and usage-quota verification against the selected subscription
